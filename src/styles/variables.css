@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+
+:root {
+  --bg: #F4F1E9;
+  --surface: #FAF9F4;
+  --surface-blue: #E9EEFA;
+  --navy: #17213A;
+  --text: #17213A;
+  --muted: #687086;
+  --line: rgba(23, 33, 58, 0.15);
+  --blue: #2458E8;
+  --blue-light: #82A0FF;
+  --shadow: 0 28px 70px rgba(23, 33, 58, 0.13);
+  --nav: rgba(244, 241, 233, 0.88);
+}
+
+:root[data-theme='dark'] {
+  --bg: #101522;
+  --surface: #171D2B;
+  --surface-blue: #1C2540;
+  --navy: #F2F2ED;
+  --text: #F2F2ED;
+  --muted: #ADB4C7;
+  --line: rgba(242, 242, 237, 0.13);
+  --blue: #82A0FF;
+  --blue-light: #2458E8;
+  --shadow: 0 28px 70px rgba(0, 0, 0, 0.30);
+  --nav: rgba(16, 21, 34, 0.90);
+}
